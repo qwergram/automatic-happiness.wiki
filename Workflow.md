@@ -1,0 +1,1 @@
+Any time I complete a feature, it should be on it's own branch, and when it's ready, it should be merged into `development` branch. When I would like to deploy what I have on `development` to AWS, I will merge into `master` and deploy that to AWS.
