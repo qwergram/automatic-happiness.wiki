@@ -1,0 +1,3 @@
+Welcome to the automatic-happiness wiki!
+
+Hello, this is the automatic-happiness wiki, this project is essentially a project I hope to maintain over the years. The ultimate goal for this project is for it to grow into an AI that will be intelligent enough to help me through life. (Yes, even smarter than siri, cortana or google). It will also serve as a sandbox for me to learn code and test out concepts.
